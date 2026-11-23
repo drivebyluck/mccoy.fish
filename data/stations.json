@@ -3150,6 +3150,15 @@
     "lon": -88.2591725
   },
   {
+    "site_no": "02464909",
+    "name": "UNIVERSITY BRANCH AT TUSCALOOSA",
+    "state": "AL",
+    "city": "Tuscaloosa",
+    "county_name": "",
+    "lat": 33.216131,
+    "lon": -87.55015
+  },
+  {
     "site_no": "02400675",
     "name": "UNNAMED TR TO BIG WILLS CR AT SR35 NR FORT PAYNE",
     "state": "AL",
@@ -6134,8 +6143,8 @@
     "state": "AZ",
     "city": "Humboldt",
     "county_name": "",
-    "lat": 34.48527778,
-    "lon": -112.2375
+    "lat": 34.485914,
+    "lon": -112.238164
   },
   {
     "site_no": "09512500",
@@ -6998,8 +7007,8 @@
     "state": "AZ",
     "city": "Pine",
     "county_name": "",
-    "lat": 34.41780739,
-    "lon": -111.2637469
+    "lat": 34.418278,
+    "lon": -111.263472
   },
   {
     "site_no": "09507980",
@@ -7061,7 +7070,7 @@
     "state": "AZ",
     "city": "Strawberry",
     "county_name": "",
-    "lat": 34.39430556,
+    "lat": 34.394306,
     "lon": -111.63
   },
   {
@@ -23486,8 +23495,8 @@
     "state": "CO",
     "city": "Crested Butte",
     "county_name": "",
-    "lat": 38.9144111,
-    "lon": -107.0340389
+    "lat": 38.914411,
+    "lon": -107.034039
   },
   {
     "site_no": "09111500",
@@ -24629,8 +24638,8 @@
     "state": "CO",
     "city": "Tates Gulch Nr Red Cliff",
     "county_name": "",
-    "lat": 39.5193333,
-    "lon": -106.3514167
+    "lat": 39.519333,
+    "lon": -106.351417
   },
   {
     "site_no": "07099215",
@@ -63063,6 +63072,15 @@
     "lon": -91.2651389
   },
   {
+    "site_no": "13076500",
+    "name": "AMERICAN FALLS RES AT AMERICAN FALLS ID",
+    "state": "ID",
+    "city": "American Falls",
+    "county_name": "",
+    "lat": 42.779167,
+    "lon": -112.879167
+  },
+  {
     "site_no": "13190000",
     "name": "ANDERSON RANCH RES AT ANDERSON RANCH DAM ID",
     "state": "ID",
@@ -75830,8 +75848,8 @@
     "state": "IN",
     "city": "Petersburg",
     "county_name": "",
-    "lat": 38.5283854,
-    "lon": -87.2538926
+    "lat": 38.540611,
+    "lon": -87.247167
   },
   {
     "site_no": "03351350",
@@ -86981,8 +86999,8 @@
     "state": "MA",
     "city": "Millbury",
     "county_name": "",
-    "lat": 42.1889835,
-    "lon": -71.7650702
+    "lat": 42.18898352,
+    "lon": -71.76507021
   },
   {
     "site_no": "412630070400301",
@@ -86991,7 +87009,7 @@
     "city": "Lamberts Cove",
     "county_name": "",
     "lat": 41.44182868,
-    "lon": -70.6670676
+    "lon": -70.66706763
   },
   {
     "site_no": "01170902",
@@ -87351,7 +87369,7 @@
     "city": "Charlemont",
     "county_name": "",
     "lat": 42.626,
-    "lon": -72.8541944
+    "lon": -72.85419444
   },
   {
     "site_no": "01170000",
@@ -87567,7 +87585,7 @@
     "city": "West Boylston",
     "county_name": "",
     "lat": 42.36453675,
-    "lon": -71.775349
+    "lon": -71.77534897
   },
   {
     "site_no": "01333000",
@@ -87621,7 +87639,7 @@
     "city": "Pondview Ave",
     "county_name": "",
     "lat": 41.66185556,
-    "lon": -70.2611917
+    "lon": -70.26119167
   },
   {
     "site_no": "01105770",
@@ -87765,7 +87783,7 @@
     "city": "Great Barrington",
     "county_name": "",
     "lat": 42.23191667,
-    "lon": -73.3546667
+    "lon": -73.35466667
   },
   {
     "site_no": "01105700",
@@ -87989,8 +88007,8 @@
     "state": "MA",
     "city": "Sandwich",
     "county_name": "",
-    "lat": 41.75747491,
-    "lon": -70.50028183
+    "lat": 41.757475,
+    "lon": -70.500283
   },
   {
     "site_no": "01171500",
@@ -88008,7 +88026,7 @@
     "city": "Spring Street At Taunton",
     "county_name": "",
     "lat": 41.89969865,
-    "lon": -71.0894663
+    "lon": -71.08946632
   },
   {
     "site_no": "01178000",
@@ -88124,8 +88142,8 @@
     "state": "MA",
     "city": "East Braintree",
     "county_name": "",
-    "lat": 42.2208065,
-    "lon": -70.9780711
+    "lat": 42.22080652,
+    "lon": -70.97807111
   },
   {
     "site_no": "01104000",
@@ -88314,7 +88332,7 @@
     "city": "Leominster",
     "county_name": "",
     "lat": 42.49506389,
-    "lon": -71.7219333
+    "lon": -71.72193333
   },
   {
     "site_no": "01169000",
@@ -88485,7 +88503,7 @@
     "city": "Canada Mills Near Holden",
     "county_name": "",
     "lat": 42.37286967,
-    "lon": -71.8281279
+    "lon": -71.82812785
   },
   {
     "site_no": "01123360",
@@ -88511,8 +88529,8 @@
     "state": "MA",
     "city": "North Grafton",
     "county_name": "",
-    "lat": 42.230372,
-    "lon": -71.7109023
+    "lat": 42.23037202,
+    "lon": -71.71090233
   },
   {
     "site_no": "01110095",
@@ -88646,8 +88664,8 @@
     "state": "MA",
     "city": "Dighton",
     "county_name": "",
-    "lat": 41.840379,
-    "lon": -71.142824
+    "lat": 41.84037903,
+    "lon": -71.14282395
   },
   {
     "site_no": "414507070091400",
@@ -88665,7 +88683,7 @@
     "city": "Spencer",
     "county_name": "",
     "lat": 42.26481407,
-    "lon": -72.0042418
+    "lon": -72.00424177
   },
   {
     "site_no": "01100627",
@@ -88673,8 +88691,8 @@
     "state": "MA",
     "city": "Balmoral Street At Andover",
     "county_name": "",
-    "lat": 42.6714806,
-    "lon": -71.1492239
+    "lat": 42.67148063,
+    "lon": -71.14922394
   },
   {
     "site_no": "01100571",
@@ -88701,7 +88719,7 @@
     "city": "Wilmington",
     "county_name": "",
     "lat": 42.5681488,
-    "lon": -71.2147792
+    "lon": -71.21477923
   },
   {
     "site_no": "01105845",
@@ -88755,7 +88773,7 @@
     "city": "Sterling",
     "county_name": "",
     "lat": 42.41080875,
-    "lon": -71.7911516
+    "lon": -71.79115162
   },
   {
     "site_no": "01104460",
@@ -88899,7 +88917,7 @@
     "city": "West Ware",
     "county_name": "",
     "lat": 42.2678699,
-    "lon": -72.3325824
+    "lon": -72.33258235
   },
   {
     "site_no": "01172020",
@@ -88943,7 +88961,7 @@
     "state": "MA",
     "city": "North Dighton",
     "county_name": "",
-    "lat": 41.8662122,
+    "lat": 41.86621222,
     "lon": -71.12282369
   },
   {
@@ -88953,7 +88971,7 @@
     "city": "West Tisbury",
     "county_name": "",
     "lat": 41.3773988,
-    "lon": -70.6764962
+    "lon": -70.67649625
   },
   {
     "site_no": "01105584",
@@ -88962,7 +88980,7 @@
     "city": "Diversion Tunnel At Quincy",
     "county_name": "",
     "lat": 42.24444444,
-    "lon": -71.0044444
+    "lon": -71.00444444
   },
   {
     "site_no": "01105874",
@@ -89142,7 +89160,7 @@
     "city": "Huntington",
     "county_name": "",
     "lat": 42.23731169,
-    "lon": -72.895654
+    "lon": -72.89565406
   },
   {
     "site_no": "01171090",
@@ -89223,7 +89241,7 @@
     "city": "Knightville",
     "county_name": "",
     "lat": 42.28786655,
-    "lon": -72.8642636
+    "lon": -72.86426357
   },
   {
     "site_no": "01183500",
@@ -89240,8 +89258,8 @@
     "state": "MA",
     "city": "South Wareham",
     "county_name": "",
-    "lat": 41.76997601,
-    "lon": -70.75445658
+    "lat": 41.769975,
+    "lon": -70.754458
   },
   {
     "site_no": "01105612",
@@ -93218,8 +93236,8 @@
     "state": "MI",
     "city": "Beitner Rd Nr Traverse City",
     "county_name": "",
-    "lat": 44.67527949,
-    "lon": -85.6309068
+    "lat": 44.675278,
+    "lon": -85.630908
   },
   {
     "site_no": "04127000",
@@ -99000,6 +99018,15 @@
     "lon": -93.91331106
   },
   {
+    "site_no": "05129490",
+    "name": "RAINY RIVER AT VOYAGEUR WY INTERNATIONAL FALLS, MN",
+    "state": "MN",
+    "city": "Voyageur Wy International Falls",
+    "county_name": "",
+    "lat": 48.604936,
+    "lon": -93.374606
+  },
+  {
     "site_no": "05137500",
     "name": "RAINY RIVER NEAR BOAT LANDING AT WHEELERS POINT,MN",
     "state": "MN",
@@ -99358,15 +99385,6 @@
     "county_name": "",
     "lat": 43.832416,
     "lon": -91.776658
-  },
-  {
-    "site_no": "05129490",
-    "name": "Rainy River at Voyageur Wy International Falls, MN",
-    "state": "MN",
-    "city": "Voyageur Wy International Falls",
-    "county_name": "",
-    "lat": 48.604936,
-    "lon": -93.374606
   },
   {
     "site_no": "05222150",
@@ -116649,6 +116667,15 @@
     "lon": -81.9051027
   },
   {
+    "site_no": "0354818645",
+    "name": "HIWASSEE RIVER AT US 64 NEAR BRASSTOWN, NC",
+    "state": "NC",
+    "city": "Us 64 Near Brasstown",
+    "county_name": "",
+    "lat": 35.058083,
+    "lon": -83.941242
+  },
+  {
     "site_no": "02084593",
     "name": "HOBUCKEN CANAL AT HOBUCKEN, NC",
     "state": "NC",
@@ -117664,6 +117691,15 @@
     "county_name": "",
     "lat": 35.39805556,
     "lon": -82.595
+  },
+  {
+    "site_no": "0208729045",
+    "name": "MINE CREEK AT NORTH HILLS DRIVE AT RALEIGH, NC",
+    "state": "NC",
+    "city": "North Hills Drive At Raleigh",
+    "county_name": "",
+    "lat": 35.8425,
+    "lon": -78.662181
   },
   {
     "site_no": "02112360",
@@ -119761,15 +119797,6 @@
     "county_name": "",
     "lat": 35.76838889,
     "lon": -78.691
-  },
-  {
-    "site_no": "0208735550",
-    "name": "WALNUT CREEK TRIB AT EVERS DRIVE AT RALEIGH, NC",
-    "state": "NC",
-    "city": "Evers Drive At Raleigh",
-    "county_name": "",
-    "lat": 35.746944,
-    "lon": -78.615
   },
   {
     "site_no": "0208735720",
@@ -125276,8 +125303,8 @@
     "state": "NE",
     "city": "Borman Bridge Nr Valentine",
     "county_name": "",
-    "lat": 42.8522222,
-    "lon": -100.5211111
+    "lat": 42.852222,
+    "lon": -100.521111
   },
   {
     "site_no": "06461080",
@@ -125285,8 +125312,8 @@
     "state": "NE",
     "city": "Cornell Bridge Nr Valentine",
     "county_name": "",
-    "lat": 42.9002222,
-    "lon": -100.4822222
+    "lat": 42.900222,
+    "lon": -100.482222
   },
   {
     "site_no": "425429100235301",
@@ -125672,8 +125699,8 @@
     "state": "NE",
     "city": "Elm Cr",
     "county_name": "",
-    "lat": 40.6855652,
-    "lon": -99.439268
+    "lat": 40.685564,
+    "lon": -99.439267
   },
   {
     "site_no": "06767970",
@@ -126302,8 +126329,8 @@
     "state": "NE",
     "city": "Overton",
     "county_name": "",
-    "lat": 40.70715556,
-    "lon": -99.55978889
+    "lat": 40.707156,
+    "lon": -99.559789
   },
   {
     "site_no": "06805530",
@@ -142925,8 +142952,8 @@
     "state": "NY",
     "city": "Mount Morris",
     "county_name": "",
-    "lat": 42.7333957,
-    "lon": -77.9108373
+    "lat": 42.732722,
+    "lon": -77.906833
   },
   {
     "site_no": "01422290",
@@ -155885,8 +155912,8 @@
     "state": "OR",
     "city": "Lebanon",
     "county_name": "",
-    "lat": 44.51484526,
-    "lon": -122.8648109
+    "lat": 44.514844,
+    "lon": -122.864811
   },
   {
     "site_no": "14313600",
@@ -168188,8 +168215,8 @@
     "state": "SC",
     "city": "Cnty Road 42 Near Gaffney",
     "county_name": "",
-    "lat": 35.0629045,
-    "lon": -81.7145444
+    "lat": 35.060717,
+    "lon": -81.714728
   },
   {
     "site_no": "02130470",
@@ -192661,6 +192688,15 @@
     "county_name": "",
     "lat": 47.4092444,
     "lon": -121.7239757
+  },
+  {
+    "site_no": "12115850",
+    "name": "CHESTER MORSE LAKE BLW OTTER CK NR CEDAR FALLS, WA",
+    "state": "WA",
+    "city": "Cedar Falls",
+    "county_name": "",
+    "lat": 47.404839,
+    "lon": -121.704811
   },
   {
     "site_no": "12448000",
