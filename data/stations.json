@@ -8042,8 +8042,8 @@
     "state": "AZ",
     "city": "Inspiration",
     "county_name": "",
-    "lat": 33.5731068,
-    "lon": -110.9012251
+    "lat": 33.573781,
+    "lon": -110.901664
   },
   {
     "site_no": "333250110524300",
@@ -15838,6 +15838,15 @@
     "county_name": "",
     "lat": 33.3111436,
     "lon": -117.3472604
+  },
+  {
+    "site_no": "11044500",
+    "name": "SANTA MARGARITA R NR FALLBROOK CA",
+    "state": "CA",
+    "city": "Fallbrook",
+    "county_name": "",
+    "lat": 33.398364,
+    "lon": -117.263092
   },
   {
     "site_no": "11044000",
@@ -45644,8 +45653,8 @@
     "state": "FL",
     "city": "Miami",
     "county_name": "",
-    "lat": 25.76138889,
-    "lon": -80.5166667
+    "lat": 25.761389,
+    "lon": -80.516667
   },
   {
     "site_no": "02289056",
@@ -71663,8 +71672,8 @@
     "state": "IN",
     "city": "Columbus",
     "county_name": "",
-    "lat": 39.20004254,
-    "lon": -85.9255163
+    "lat": 39.200042,
+    "lon": -85.925517
   },
   {
     "site_no": "03365500",
@@ -87521,8 +87530,8 @@
     "state": "MA",
     "city": "Amherst",
     "county_name": "",
-    "lat": 42.35842359,
-    "lon": -72.50592039
+    "lat": 42.358425,
+    "lon": -72.505919
   },
   {
     "site_no": "01161340",
@@ -89051,8 +89060,8 @@
     "state": "MA",
     "city": "Becket Center",
     "county_name": "",
-    "lat": 42.26359308,
-    "lon": -73.04619395
+    "lat": 42.263592,
+    "lon": -73.046194
   },
   {
     "site_no": "01105892",
@@ -91602,15 +91611,6 @@
     "lon": -76.17444444
   },
   {
-    "site_no": "01580570",
-    "name": "SUSQUEHANNA RIVER AT LAPIDUM, MD",
-    "state": "MD",
-    "city": "Lapidum",
-    "county_name": "",
-    "lat": 39.6011111,
-    "lon": -76.1269444
-  },
-  {
     "site_no": "01579550",
     "name": "SUSQUEHANNA RIVER NEAR DARLINGTON, MD",
     "state": "MD",
@@ -91654,6 +91654,15 @@
     "county_name": "",
     "lat": 38.24175,
     "lon": -76.503667
+  },
+  {
+    "site_no": "01580570",
+    "name": "Susquehanna River at Port Deposit, MD",
+    "state": "MD",
+    "city": "Port Deposit",
+    "county_name": "",
+    "lat": 39.600694,
+    "lon": -76.113
   },
   {
     "site_no": "01644390",
@@ -164475,438 +164484,6 @@
     "lon": -77.6907967
   },
   {
-    "site_no": "01106000",
-    "name": "ADAMSVILLE BROOK AT ADAMSVILLE, RI",
-    "state": "RI",
-    "city": "Adamsville",
-    "county_name": "",
-    "lat": 41.558314,
-    "lon": -71.129192
-  },
-  {
-    "site_no": "01118356",
-    "name": "ASHWAY RIVER AT EXTENSION 184 NEAR ASHWAY, RI",
-    "state": "RI",
-    "city": "Extension 184 Near Ashway",
-    "county_name": "",
-    "lat": 41.44326389,
-    "lon": -71.79625
-  },
-  {
-    "site_no": "01115275",
-    "name": "BEAR TREE BROOK NR CLAYVILLE, RI",
-    "state": "RI",
-    "city": "Clayville",
-    "county_name": "",
-    "lat": 41.7824801,
-    "lon": -71.674764
-  },
-  {
-    "site_no": "01117468",
-    "name": "BEAVER RIVER NEAR USQUEPAUG, RI",
-    "state": "RI",
-    "city": "Usquepaug",
-    "county_name": "",
-    "lat": 41.49260037,
-    "lon": -71.6281194
-  },
-  {
-    "site_no": "01117471",
-    "name": "BEAVER RIVER SHANNOCK HILL RD, NEAR SHANNOCK, RI",
-    "state": "RI",
-    "city": "Shannock",
-    "county_name": "",
-    "lat": 41.4642672,
-    "lon": -71.62784109
-  },
-  {
-    "site_no": "01113895",
-    "name": "BLACKSTONE R AT ROOSEVELT ST AT PAWTUCKET RI",
-    "state": "RI",
-    "city": "Roosevelt St At Pawtucket",
-    "county_name": "",
-    "lat": 41.8884331,
-    "lon": -71.38144467
-  },
-  {
-    "site_no": "01112900",
-    "name": "BLACKSTONE RIVER AT MANVILLE, RI",
-    "state": "RI",
-    "city": "Manville",
-    "county_name": "",
-    "lat": 41.97120979,
-    "lon": -71.4700599
-  },
-  {
-    "site_no": "01112500",
-    "name": "BLACKSTONE RIVER AT WOONSOCKET, RI",
-    "state": "RI",
-    "city": "Woonsocket",
-    "county_name": "",
-    "lat": 42.0064871,
-    "lon": -71.5025613
-  },
-  {
-    "site_no": "01111500",
-    "name": "BRANCH RIVER AT FORESTDALE, RI",
-    "state": "RI",
-    "city": "Forestdale",
-    "county_name": "",
-    "lat": 41.99648716,
-    "lon": -71.56200758
-  },
-  {
-    "site_no": "01115770",
-    "name": "CARR RIVER NEAR NOOSENECK, RI",
-    "state": "RI",
-    "city": "Nooseneck",
-    "county_name": "",
-    "lat": 41.6431557,
-    "lon": -71.6078415
-  },
-  {
-    "site_no": "01115280",
-    "name": "CORK BK AT ROCKLAND SCITUATE RD NR CLAYVILLE, RI",
-    "state": "RI",
-    "city": "Rockland Scituate Rd Nr Clayville",
-    "county_name": "",
-    "lat": 41.80398827,
-    "lon": -71.6497879
-  },
-  {
-    "site_no": "01117350",
-    "name": "Chipuxet River at West Kingston, RI",
-    "state": "RI",
-    "city": "West Kingston",
-    "county_name": "",
-    "lat": 41.48220458,
-    "lon": -71.5511513
-  },
-  {
-    "site_no": "01115190",
-    "name": "DOLLY COLE BK AT OLD DANIELSON PK AT S FOSTER, RI",
-    "state": "RI",
-    "city": "Old Danielson Pk At S Foster",
-    "county_name": "",
-    "lat": 41.8223213,
-    "lon": -71.70034528
-  },
-  {
-    "site_no": "01115265",
-    "name": "HEMLOCK BROOK AT KING ROAD NR FOSTER, RI",
-    "state": "RI",
-    "city": "King Road Nr Foster",
-    "county_name": "",
-    "lat": 41.7906548,
-    "lon": -71.6986785
-  },
-  {
-    "site_no": "01116905",
-    "name": "HUNT R 250 FT DS FRY BRK AT FRENCHTOWN, RI",
-    "state": "RI",
-    "city": "Frenchtown",
-    "county_name": "",
-    "lat": 41.63,
-    "lon": -71.47888889
-  },
-  {
-    "site_no": "01117000",
-    "name": "HUNT RIVER NEAR EAST GREENWICH, RI",
-    "state": "RI",
-    "city": "East Greenwich",
-    "county_name": "",
-    "lat": 41.6412122,
-    "lon": -71.4445016
-  },
-  {
-    "site_no": "01115110",
-    "name": "HUNTINGHOUSE BK AT ELMDALE RD AT N SCITUATE, RI",
-    "state": "RI",
-    "city": "Elmdale Rd At N Scituate",
-    "county_name": "",
-    "lat": 41.8456548,
-    "lon": -71.6095088
-  },
-  {
-    "site_no": "01114000",
-    "name": "MOSHASSUCK RIVER AT PROVIDENCE, RI",
-    "state": "RI",
-    "city": "Providence",
-    "county_name": "",
-    "lat": 41.833989,
-    "lon": -71.41061208
-  },
-  {
-    "site_no": "01115170",
-    "name": "MOSWANSICUT STREAM NR NORTH SCITUATE, RI",
-    "state": "RI",
-    "city": "North Scituate",
-    "county_name": "",
-    "lat": 41.84093269,
-    "lon": -71.584508
-  },
-  {
-    "site_no": "01111300",
-    "name": "NIPMUC RIVER NEAR HARRISVILLE, RI",
-    "state": "RI",
-    "city": "Harrisville",
-    "county_name": "",
-    "lat": 41.9812093,
-    "lon": -71.68590049
-  },
-  {
-    "site_no": "01115630",
-    "name": "NOOSENECK RIVER AT NOOSENECK, RI",
-    "state": "RI",
-    "city": "Nooseneck",
-    "county_name": "",
-    "lat": 41.6267667,
-    "lon": -71.6325646
-  },
-  {
-    "site_no": "01115500",
-    "name": "NORTH BRANCH PAWTUXET RIVER AT FISKEVILLE, RI",
-    "state": "RI",
-    "city": "Fiskeville",
-    "county_name": "",
-    "lat": 41.73287798,
-    "lon": -71.5497842
-  },
-  {
-    "site_no": "01118500",
-    "name": "PAWCATUCK RIVER AT WESTERLY, RI",
-    "state": "RI",
-    "city": "Westerly",
-    "county_name": "",
-    "lat": 41.385278,
-    "lon": -71.833056
-  },
-  {
-    "site_no": "412301071500100",
-    "name": "PAWCATUCK RIVER DS OF STILLMAN AVE AT WESTERLY, RI",
-    "state": "RI",
-    "city": "Westerly",
-    "county_name": "",
-    "lat": 41.38359567,
-    "lon": -71.8331056
-  },
-  {
-    "site_no": "01116500",
-    "name": "PAWTUXET RIVER AT CRANSTON, RI",
-    "state": "RI",
-    "city": "Cranston",
-    "county_name": "",
-    "lat": 41.75093399,
-    "lon": -71.4450575
-  },
-  {
-    "site_no": "01116617",
-    "name": "PAWTUXET RIVER AT PAWTUXET, RI",
-    "state": "RI",
-    "city": "Pawtuxet",
-    "county_name": "",
-    "lat": 41.7676007,
-    "lon": -71.4053335
-  },
-  {
-    "site_no": "01115098",
-    "name": "PEEPTOAD BROOK AT ELMDALE RD NR NORTH SCITUATE, RI",
-    "state": "RI",
-    "city": "Elmdale Rd Nr North Scituate",
-    "county_name": "",
-    "lat": 41.8525992,
-    "lon": -71.6061754
-  },
-  {
-    "site_no": "011151843",
-    "name": "PONAGANSET RIVER AT RSVR OUTLET AT GLOCESTER, RI",
-    "state": "RI",
-    "city": "Rsvr Outlet At Glocester",
-    "county_name": "",
-    "lat": 41.86715468,
-    "lon": -71.7413266
-  },
-  {
-    "site_no": "01115187",
-    "name": "PONAGANSET RIVER AT SOUTH FOSTER, RI",
-    "state": "RI",
-    "city": "South Foster",
-    "county_name": "",
-    "lat": 41.8187102,
-    "lon": -71.7050677
-  },
-  {
-    "site_no": "01117430",
-    "name": "Pawcatuck River at Kenyon, RI",
-    "state": "RI",
-    "city": "Kenyon",
-    "county_name": "",
-    "lat": 41.44609413,
-    "lon": -71.62115384
-  },
-  {
-    "site_no": "01117500",
-    "name": "Pawcatuck River at Wood River Junction, RI",
-    "state": "RI",
-    "city": "",
-    "county_name": "",
-    "lat": 41.44498329,
-    "lon": -71.68087799
-  },
-  {
-    "site_no": "01117370",
-    "name": "QUEEN R AT LIBERTY RD AT LIBERTY RI",
-    "state": "RI",
-    "city": "Liberty Rd At Liberty",
-    "county_name": "",
-    "lat": 41.53898957,
-    "lon": -71.568673
-  },
-  {
-    "site_no": "01115183",
-    "name": "QUONOPAUG BK AT RT 116 NR NORTH SCITUATE, RI",
-    "state": "RI",
-    "city": "Rt 116 Nr North Scituate",
-    "county_name": "",
-    "lat": 41.79759966,
-    "lon": -71.5847857
-  },
-  {
-    "site_no": "01115114",
-    "name": "RUSH BROOK NEAR ELMDALE RD NEAR NORTH SCITUATE, RI",
-    "state": "RI",
-    "city": "Elmdale Rd Near North Scituate",
-    "county_name": "",
-    "lat": 41.83759929,
-    "lon": -71.6120089
-  },
-  {
-    "site_no": "01116000",
-    "name": "SOUTH BRANCH PAWTUXET RIVER AT WASHINGTON, RI",
-    "state": "RI",
-    "city": "Washington",
-    "county_name": "",
-    "lat": 41.69010026,
-    "lon": -71.5658958
-  },
-  {
-    "site_no": "01115184",
-    "name": "SPRUCE BROOK NR NORTH SCITUATE, RI",
-    "state": "RI",
-    "city": "North Scituate",
-    "county_name": "",
-    "lat": 41.7887107,
-    "lon": -71.6200647
-  },
-  {
-    "site_no": "01115278",
-    "name": "SWAMP BROOK AT PONAGANSETT ROAD NR CLAYVILLE, RI",
-    "state": "RI",
-    "city": "Ponagansett Road Nr Clayville",
-    "county_name": "",
-    "lat": 41.7968,
-    "lon": -71.669431
-  },
-  {
-    "site_no": "01109403",
-    "name": "TEN MILE R., PAWTUCKET AVE. AT E. PROVIDENCE, RI",
-    "state": "RI",
-    "city": "E. Providence",
-    "county_name": "",
-    "lat": 41.83093377,
-    "lon": -71.3503315
-  },
-  {
-    "site_no": "01115120",
-    "name": "UNNAMED TRIB TO SCITUATE RES NR NORTH SCITUATE, RI",
-    "state": "RI",
-    "city": "North Scituate",
-    "county_name": "",
-    "lat": 41.8314882,
-    "lon": -71.6089532
-  },
-  {
-    "site_no": "01117420",
-    "name": "Usquepaug River Near Usquepaug, RI",
-    "state": "RI",
-    "city": "Usquepaug",
-    "county_name": "",
-    "lat": 41.47664932,
-    "lon": -71.60476418
-  },
-  {
-    "site_no": "01115276",
-    "name": "WESTCONNAUG STREAM AT PLAINFIELD PIKE, RI",
-    "state": "RI",
-    "city": "Plainfield Pike",
-    "county_name": "",
-    "lat": 41.7853772,
-    "lon": -71.6672885
-  },
-  {
-    "site_no": "413413071270400",
-    "name": "WICKFORD TIDE GAGE NORTH KINGSTOWN, RI",
-    "state": "RI",
-    "city": "Wickford Tide Gage North Kingstown",
-    "county_name": "",
-    "lat": 41.57027778,
-    "lon": -71.4511111
-  },
-  {
-    "site_no": "01115297",
-    "name": "WILBUR HOLLOW BK AT OLD PLAINFIELD PK NR CLAYVILLE",
-    "state": "RI",
-    "city": "Old Plainfield Pk Nr Clayville",
-    "county_name": "",
-    "lat": 41.7648219,
-    "lon": -71.6356207
-  },
-  {
-    "site_no": "01115185",
-    "name": "WINSOR BROOK AT WINSOR RD NEAR SOUTH FOSTER, RI",
-    "state": "RI",
-    "city": "Winsor Rd Near South Foster",
-    "county_name": "",
-    "lat": 41.83621005,
-    "lon": -71.72256829
-  },
-  {
-    "site_no": "01118000",
-    "name": "WOOD RIVER AT HOPE VALLEY, RI",
-    "state": "RI",
-    "city": "Hope Valley",
-    "county_name": "",
-    "lat": 41.49815516,
-    "lon": -71.7164561
-  },
-  {
-    "site_no": "01117800",
-    "name": "WOOD RIVER NEAR ARCADIA, RI",
-    "state": "RI",
-    "city": "Arcadia",
-    "county_name": "",
-    "lat": 41.5739884,
-    "lon": -71.72062318
-  },
-  {
-    "site_no": "01114500",
-    "name": "WOONASQUATUCKET RIVER AT CENTERDALE, RI",
-    "state": "RI",
-    "city": "Centerdale",
-    "county_name": "",
-    "lat": 41.8589884,
-    "lon": -71.4872823
-  },
-  {
-    "site_no": "411838071513000",
-    "name": "Watch Hill Cove Tide Gage Westerly, RI",
-    "state": "RI",
-    "city": "Watch Hill Cove Tide Gage Westerly",
-    "county_name": "",
-    "lat": 41.31055556,
-    "lon": -71.85833333
-  },
-  {
     "site_no": "021749989",
     "name": "129D-001",
     "state": "SC",
@@ -168152,8 +167729,8 @@
     "state": "SC",
     "city": "Main Rd Below Rantowles",
     "county_name": "",
-    "lat": 32.7851111,
-    "lon": -80.1068611
+    "lat": 32.785111,
+    "lon": -80.106861
   },
   {
     "site_no": "02146820",
@@ -195989,8 +195566,8 @@
     "state": "WA",
     "city": "Gold Bar",
     "county_name": "",
-    "lat": 47.8639672,
-    "lon": -121.682596
+    "lat": 47.863967,
+    "lon": -121.682597
   },
   {
     "site_no": "12207750",
