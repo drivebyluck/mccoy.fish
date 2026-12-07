@@ -522,6 +522,15 @@
     "lon": -86.6077617
   },
   {
+    "site_no": "03587320",
+    "name": "BLUEWATER CREEK NR ANTIOCH, AL",
+    "state": "AL",
+    "city": "Antioch",
+    "county_name": "",
+    "lat": 34.92055,
+    "lon": -87.44175
+  },
+  {
     "site_no": "02448900",
     "name": "BODKA CREEK NEAR GEIGER, AL.",
     "state": "AL",
@@ -664,15 +673,6 @@
     "county_name": "",
     "lat": 31.02055556,
     "lon": -85.3502778
-  },
-  {
-    "site_no": "03587320",
-    "name": "Bluewater Creek nr Antioch, AL",
-    "state": "AL",
-    "city": "Antioch",
-    "county_name": "",
-    "lat": 34.92055,
-    "lon": -87.44175
   },
   {
     "site_no": "02419865",
@@ -11697,7 +11697,7 @@
     "city": "Tracy",
     "county_name": "",
     "lat": 37.82,
-    "lon": -121.5447222
+    "lon": -121.544722
   },
   {
     "site_no": "10260865",
@@ -11750,7 +11750,7 @@
     "state": "CA",
     "city": "Courtland",
     "county_name": "",
-    "lat": 38.31791667,
+    "lat": 38.317917,
     "lon": -121.69425
   },
   {
@@ -13613,8 +13613,8 @@
     "state": "CA",
     "city": "Courtland",
     "county_name": "",
-    "lat": 38.30202778,
-    "lon": -121.69377778
+    "lat": 38.302028,
+    "lon": -121.693778
   },
   {
     "site_no": "10255502",
@@ -13811,8 +13811,8 @@
     "state": "CA",
     "city": "",
     "county_name": "",
-    "lat": 37.81048298,
-    "lon": -121.5424488
+    "lat": 37.810483,
+    "lon": -121.54245
   },
   {
     "site_no": "11313315",
@@ -16502,8 +16502,8 @@
     "state": "CA",
     "city": "Benicia",
     "county_name": "",
-    "lat": 38.12379722,
-    "lon": -122.08138611
+    "lat": 38.123797,
+    "lon": -122.081386
   },
   {
     "site_no": "11451690",
@@ -17645,8 +17645,8 @@
     "state": "CO",
     "city": "Hotchkiss",
     "county_name": "",
-    "lat": 38.74277778,
-    "lon": -107.7241667
+    "lat": 38.742778,
+    "lon": -107.724167
   },
   {
     "site_no": "09013000",
@@ -21049,15 +21049,6 @@
     "county_name": "",
     "lat": 39.19688889,
     "lon": -106.8189167
-  },
-  {
-    "site_no": "09073721",
-    "name": "HUNTER CREEK CONDUIT BYPASS NEAR ASPEN, CO",
-    "state": "CO",
-    "city": "Aspen",
-    "county_name": "",
-    "lat": 39.20756944,
-    "lon": -106.6803917
   },
   {
     "site_no": "09073720",
@@ -33413,8 +33404,8 @@
     "state": "FL",
     "city": "Hampton Springs",
     "county_name": "",
-    "lat": 30.01132315,
-    "lon": -83.7776534
+    "lat": 30.011322,
+    "lon": -83.777653
   },
   {
     "site_no": "02325000",
@@ -43367,8 +43358,8 @@
     "state": "FL",
     "city": "Graham",
     "county_name": "",
-    "lat": 29.84635394,
-    "lon": -82.2195493
+    "lat": 29.846353,
+    "lon": -82.21955
   },
   {
     "site_no": "02322000",
@@ -47219,8 +47210,8 @@
     "state": "FL",
     "city": "Wacissa Fla",
     "county_name": "",
-    "lat": 30.3013159,
-    "lon": -83.9796085
+    "lat": 30.301317,
+    "lon": -83.979608
   },
   {
     "site_no": "02359640",
@@ -60352,6 +60343,15 @@
     "county_name": "",
     "lat": 43.24525718,
     "lon": -96.177523
+  },
+  {
+    "site_no": "05486230",
+    "name": "Bush Branch Creek near Stanzel, IA",
+    "state": "IA",
+    "city": "Stanzel",
+    "county_name": "",
+    "lat": 41.31582219,
+    "lon": -94.2785697
   },
   {
     "site_no": "05451765",
@@ -105368,8 +105368,8 @@
     "state": "MS",
     "city": "Willows",
     "county_name": "",
-    "lat": 32.0186111,
-    "lon": -90.8783333
+    "lat": 32.018611,
+    "lon": -90.878333
   },
   {
     "site_no": "07290218",
@@ -107204,8 +107204,8 @@
     "state": "MS",
     "city": "Rosetta",
     "county_name": "",
-    "lat": 31.3247222,
-    "lon": -91.1094444
+    "lat": 31.324722,
+    "lon": -91.109444
   },
   {
     "site_no": "340423090210800",
@@ -111668,8 +111668,8 @@
     "state": "MT",
     "city": "Logan",
     "county_name": "",
-    "lat": 45.8862472,
-    "lon": -111.4420083
+    "lat": 45.886247,
+    "lon": -111.442008
   },
   {
     "site_no": "06043500",
@@ -112361,8 +112361,8 @@
     "state": "MT",
     "city": "West Glacier",
     "county_name": "",
-    "lat": 48.499508,
-    "lon": -113.975933
+    "lat": 48.497897,
+    "lon": -113.984742
   },
   {
     "site_no": "12332000",
@@ -142115,8 +142115,8 @@
     "state": "NY",
     "city": "Ischua Valley Cc Nr Franklinville",
     "county_name": "",
-    "lat": 42.35572222,
-    "lon": -78.45405556
+    "lat": 42.355722,
+    "lon": -78.454056
   },
   {
     "site_no": "422917076275702",
@@ -161222,8 +161222,8 @@
     "state": "PA",
     "city": "Howellville",
     "county_name": "",
-    "lat": 40.0667738,
-    "lon": -75.4724167
+    "lat": 40.066775,
+    "lon": -75.472417
   },
   {
     "site_no": "01432045",
@@ -163895,8 +163895,8 @@
     "state": "PA",
     "city": "Pa Turnpike Br Near Valley Forge",
     "county_name": "",
-    "lat": 40.07927367,
-    "lon": -75.46074808
+    "lat": 40.079275,
+    "lon": -75.460747
   },
   {
     "site_no": "01473170",
@@ -163904,8 +163904,8 @@
     "state": "PA",
     "city": "Wilson Road Near Valley Forge",
     "county_name": "",
-    "lat": 40.0814959,
-    "lon": -75.4565809
+    "lat": 40.081497,
+    "lon": -75.456581
   },
   {
     "site_no": "01473168",
@@ -163913,8 +163913,8 @@
     "state": "PA",
     "city": "Valley Forge",
     "county_name": "",
-    "lat": 40.06982927,
-    "lon": -75.4732498
+    "lat": 40.069828,
+    "lon": -75.47325
   },
   {
     "site_no": "01438301",
@@ -164482,6 +164482,438 @@
     "county_name": "",
     "lat": 41.3894498,
     "lon": -77.6907967
+  },
+  {
+    "site_no": "01106000",
+    "name": "ADAMSVILLE BROOK AT ADAMSVILLE, RI",
+    "state": "RI",
+    "city": "Adamsville",
+    "county_name": "",
+    "lat": 41.558314,
+    "lon": -71.129192
+  },
+  {
+    "site_no": "01118356",
+    "name": "ASHWAY RIVER AT EXTENSION 184 NEAR ASHWAY, RI",
+    "state": "RI",
+    "city": "Extension 184 Near Ashway",
+    "county_name": "",
+    "lat": 41.44326389,
+    "lon": -71.79625
+  },
+  {
+    "site_no": "01115275",
+    "name": "BEAR TREE BROOK NR CLAYVILLE, RI",
+    "state": "RI",
+    "city": "Clayville",
+    "county_name": "",
+    "lat": 41.7824801,
+    "lon": -71.674764
+  },
+  {
+    "site_no": "01117468",
+    "name": "BEAVER RIVER NEAR USQUEPAUG, RI",
+    "state": "RI",
+    "city": "Usquepaug",
+    "county_name": "",
+    "lat": 41.49260037,
+    "lon": -71.6281194
+  },
+  {
+    "site_no": "01117471",
+    "name": "BEAVER RIVER SHANNOCK HILL RD, NEAR SHANNOCK, RI",
+    "state": "RI",
+    "city": "Shannock",
+    "county_name": "",
+    "lat": 41.4642672,
+    "lon": -71.62784109
+  },
+  {
+    "site_no": "01113895",
+    "name": "BLACKSTONE R AT ROOSEVELT ST AT PAWTUCKET RI",
+    "state": "RI",
+    "city": "Roosevelt St At Pawtucket",
+    "county_name": "",
+    "lat": 41.8884331,
+    "lon": -71.38144467
+  },
+  {
+    "site_no": "01112900",
+    "name": "BLACKSTONE RIVER AT MANVILLE, RI",
+    "state": "RI",
+    "city": "Manville",
+    "county_name": "",
+    "lat": 41.97120979,
+    "lon": -71.4700599
+  },
+  {
+    "site_no": "01112500",
+    "name": "BLACKSTONE RIVER AT WOONSOCKET, RI",
+    "state": "RI",
+    "city": "Woonsocket",
+    "county_name": "",
+    "lat": 42.0064871,
+    "lon": -71.5025613
+  },
+  {
+    "site_no": "01111500",
+    "name": "BRANCH RIVER AT FORESTDALE, RI",
+    "state": "RI",
+    "city": "Forestdale",
+    "county_name": "",
+    "lat": 41.99648716,
+    "lon": -71.56200758
+  },
+  {
+    "site_no": "01115770",
+    "name": "CARR RIVER NEAR NOOSENECK, RI",
+    "state": "RI",
+    "city": "Nooseneck",
+    "county_name": "",
+    "lat": 41.6431557,
+    "lon": -71.6078415
+  },
+  {
+    "site_no": "01115280",
+    "name": "CORK BK AT ROCKLAND SCITUATE RD NR CLAYVILLE, RI",
+    "state": "RI",
+    "city": "Rockland Scituate Rd Nr Clayville",
+    "county_name": "",
+    "lat": 41.80398827,
+    "lon": -71.6497879
+  },
+  {
+    "site_no": "01117350",
+    "name": "Chipuxet River at West Kingston, RI",
+    "state": "RI",
+    "city": "West Kingston",
+    "county_name": "",
+    "lat": 41.48220458,
+    "lon": -71.5511513
+  },
+  {
+    "site_no": "01115190",
+    "name": "DOLLY COLE BK AT OLD DANIELSON PK AT S FOSTER, RI",
+    "state": "RI",
+    "city": "Old Danielson Pk At S Foster",
+    "county_name": "",
+    "lat": 41.8223213,
+    "lon": -71.70034528
+  },
+  {
+    "site_no": "01115265",
+    "name": "HEMLOCK BROOK AT KING ROAD NR FOSTER, RI",
+    "state": "RI",
+    "city": "King Road Nr Foster",
+    "county_name": "",
+    "lat": 41.7906548,
+    "lon": -71.6986785
+  },
+  {
+    "site_no": "01116905",
+    "name": "HUNT R 250 FT DS FRY BRK AT FRENCHTOWN, RI",
+    "state": "RI",
+    "city": "Frenchtown",
+    "county_name": "",
+    "lat": 41.63,
+    "lon": -71.47888889
+  },
+  {
+    "site_no": "01117000",
+    "name": "HUNT RIVER NEAR EAST GREENWICH, RI",
+    "state": "RI",
+    "city": "East Greenwich",
+    "county_name": "",
+    "lat": 41.6412122,
+    "lon": -71.4445016
+  },
+  {
+    "site_no": "01115110",
+    "name": "HUNTINGHOUSE BK AT ELMDALE RD AT N SCITUATE, RI",
+    "state": "RI",
+    "city": "Elmdale Rd At N Scituate",
+    "county_name": "",
+    "lat": 41.8456548,
+    "lon": -71.6095088
+  },
+  {
+    "site_no": "01114000",
+    "name": "MOSHASSUCK RIVER AT PROVIDENCE, RI",
+    "state": "RI",
+    "city": "Providence",
+    "county_name": "",
+    "lat": 41.833989,
+    "lon": -71.41061208
+  },
+  {
+    "site_no": "01115170",
+    "name": "MOSWANSICUT STREAM NR NORTH SCITUATE, RI",
+    "state": "RI",
+    "city": "North Scituate",
+    "county_name": "",
+    "lat": 41.84093269,
+    "lon": -71.584508
+  },
+  {
+    "site_no": "01111300",
+    "name": "NIPMUC RIVER NEAR HARRISVILLE, RI",
+    "state": "RI",
+    "city": "Harrisville",
+    "county_name": "",
+    "lat": 41.9812093,
+    "lon": -71.68590049
+  },
+  {
+    "site_no": "01115630",
+    "name": "NOOSENECK RIVER AT NOOSENECK, RI",
+    "state": "RI",
+    "city": "Nooseneck",
+    "county_name": "",
+    "lat": 41.6267667,
+    "lon": -71.6325646
+  },
+  {
+    "site_no": "01115500",
+    "name": "NORTH BRANCH PAWTUXET RIVER AT FISKEVILLE, RI",
+    "state": "RI",
+    "city": "Fiskeville",
+    "county_name": "",
+    "lat": 41.73287798,
+    "lon": -71.5497842
+  },
+  {
+    "site_no": "01118500",
+    "name": "PAWCATUCK RIVER AT WESTERLY, RI",
+    "state": "RI",
+    "city": "Westerly",
+    "county_name": "",
+    "lat": 41.385278,
+    "lon": -71.833056
+  },
+  {
+    "site_no": "412301071500100",
+    "name": "PAWCATUCK RIVER DS OF STILLMAN AVE AT WESTERLY, RI",
+    "state": "RI",
+    "city": "Westerly",
+    "county_name": "",
+    "lat": 41.38359567,
+    "lon": -71.8331056
+  },
+  {
+    "site_no": "01116500",
+    "name": "PAWTUXET RIVER AT CRANSTON, RI",
+    "state": "RI",
+    "city": "Cranston",
+    "county_name": "",
+    "lat": 41.75093399,
+    "lon": -71.4450575
+  },
+  {
+    "site_no": "01116617",
+    "name": "PAWTUXET RIVER AT PAWTUXET, RI",
+    "state": "RI",
+    "city": "Pawtuxet",
+    "county_name": "",
+    "lat": 41.7676007,
+    "lon": -71.4053335
+  },
+  {
+    "site_no": "01115098",
+    "name": "PEEPTOAD BROOK AT ELMDALE RD NR NORTH SCITUATE, RI",
+    "state": "RI",
+    "city": "Elmdale Rd Nr North Scituate",
+    "county_name": "",
+    "lat": 41.8525992,
+    "lon": -71.6061754
+  },
+  {
+    "site_no": "011151843",
+    "name": "PONAGANSET RIVER AT RSVR OUTLET AT GLOCESTER, RI",
+    "state": "RI",
+    "city": "Rsvr Outlet At Glocester",
+    "county_name": "",
+    "lat": 41.86715468,
+    "lon": -71.7413266
+  },
+  {
+    "site_no": "01115187",
+    "name": "PONAGANSET RIVER AT SOUTH FOSTER, RI",
+    "state": "RI",
+    "city": "South Foster",
+    "county_name": "",
+    "lat": 41.8187102,
+    "lon": -71.7050677
+  },
+  {
+    "site_no": "01117430",
+    "name": "Pawcatuck River at Kenyon, RI",
+    "state": "RI",
+    "city": "Kenyon",
+    "county_name": "",
+    "lat": 41.44609413,
+    "lon": -71.62115384
+  },
+  {
+    "site_no": "01117500",
+    "name": "Pawcatuck River at Wood River Junction, RI",
+    "state": "RI",
+    "city": "",
+    "county_name": "",
+    "lat": 41.44498329,
+    "lon": -71.68087799
+  },
+  {
+    "site_no": "01117370",
+    "name": "QUEEN R AT LIBERTY RD AT LIBERTY RI",
+    "state": "RI",
+    "city": "Liberty Rd At Liberty",
+    "county_name": "",
+    "lat": 41.53898957,
+    "lon": -71.568673
+  },
+  {
+    "site_no": "01115183",
+    "name": "QUONOPAUG BK AT RT 116 NR NORTH SCITUATE, RI",
+    "state": "RI",
+    "city": "Rt 116 Nr North Scituate",
+    "county_name": "",
+    "lat": 41.79759966,
+    "lon": -71.5847857
+  },
+  {
+    "site_no": "01115114",
+    "name": "RUSH BROOK NEAR ELMDALE RD NEAR NORTH SCITUATE, RI",
+    "state": "RI",
+    "city": "Elmdale Rd Near North Scituate",
+    "county_name": "",
+    "lat": 41.83759929,
+    "lon": -71.6120089
+  },
+  {
+    "site_no": "01116000",
+    "name": "SOUTH BRANCH PAWTUXET RIVER AT WASHINGTON, RI",
+    "state": "RI",
+    "city": "Washington",
+    "county_name": "",
+    "lat": 41.69010026,
+    "lon": -71.5658958
+  },
+  {
+    "site_no": "01115184",
+    "name": "SPRUCE BROOK NR NORTH SCITUATE, RI",
+    "state": "RI",
+    "city": "North Scituate",
+    "county_name": "",
+    "lat": 41.7887107,
+    "lon": -71.6200647
+  },
+  {
+    "site_no": "01115278",
+    "name": "SWAMP BROOK AT PONAGANSETT ROAD NR CLAYVILLE, RI",
+    "state": "RI",
+    "city": "Ponagansett Road Nr Clayville",
+    "county_name": "",
+    "lat": 41.7968,
+    "lon": -71.669431
+  },
+  {
+    "site_no": "01109403",
+    "name": "TEN MILE R., PAWTUCKET AVE. AT E. PROVIDENCE, RI",
+    "state": "RI",
+    "city": "E. Providence",
+    "county_name": "",
+    "lat": 41.83093377,
+    "lon": -71.3503315
+  },
+  {
+    "site_no": "01115120",
+    "name": "UNNAMED TRIB TO SCITUATE RES NR NORTH SCITUATE, RI",
+    "state": "RI",
+    "city": "North Scituate",
+    "county_name": "",
+    "lat": 41.8314882,
+    "lon": -71.6089532
+  },
+  {
+    "site_no": "01117420",
+    "name": "Usquepaug River Near Usquepaug, RI",
+    "state": "RI",
+    "city": "Usquepaug",
+    "county_name": "",
+    "lat": 41.47664932,
+    "lon": -71.60476418
+  },
+  {
+    "site_no": "01115276",
+    "name": "WESTCONNAUG STREAM AT PLAINFIELD PIKE, RI",
+    "state": "RI",
+    "city": "Plainfield Pike",
+    "county_name": "",
+    "lat": 41.7853772,
+    "lon": -71.6672885
+  },
+  {
+    "site_no": "413413071270400",
+    "name": "WICKFORD TIDE GAGE NORTH KINGSTOWN, RI",
+    "state": "RI",
+    "city": "Wickford Tide Gage North Kingstown",
+    "county_name": "",
+    "lat": 41.57027778,
+    "lon": -71.4511111
+  },
+  {
+    "site_no": "01115297",
+    "name": "WILBUR HOLLOW BK AT OLD PLAINFIELD PK NR CLAYVILLE",
+    "state": "RI",
+    "city": "Old Plainfield Pk Nr Clayville",
+    "county_name": "",
+    "lat": 41.7648219,
+    "lon": -71.6356207
+  },
+  {
+    "site_no": "01115185",
+    "name": "WINSOR BROOK AT WINSOR RD NEAR SOUTH FOSTER, RI",
+    "state": "RI",
+    "city": "Winsor Rd Near South Foster",
+    "county_name": "",
+    "lat": 41.83621005,
+    "lon": -71.72256829
+  },
+  {
+    "site_no": "01118000",
+    "name": "WOOD RIVER AT HOPE VALLEY, RI",
+    "state": "RI",
+    "city": "Hope Valley",
+    "county_name": "",
+    "lat": 41.49815516,
+    "lon": -71.7164561
+  },
+  {
+    "site_no": "01117800",
+    "name": "WOOD RIVER NEAR ARCADIA, RI",
+    "state": "RI",
+    "city": "Arcadia",
+    "county_name": "",
+    "lat": 41.5739884,
+    "lon": -71.72062318
+  },
+  {
+    "site_no": "01114500",
+    "name": "WOONASQUATUCKET RIVER AT CENTERDALE, RI",
+    "state": "RI",
+    "city": "Centerdale",
+    "county_name": "",
+    "lat": 41.8589884,
+    "lon": -71.4872823
+  },
+  {
+    "site_no": "411838071513000",
+    "name": "Watch Hill Cove Tide Gage Westerly, RI",
+    "state": "RI",
+    "city": "Watch Hill Cove Tide Gage Westerly",
+    "county_name": "",
+    "lat": 41.31055556,
+    "lon": -71.85833333
   },
   {
     "site_no": "021749989",
@@ -180581,8 +181013,8 @@
     "state": "TX",
     "city": "S. Chadbourne St. Nr San Angelo",
     "county_name": "",
-    "lat": 31.43577778,
-    "lon": -100.43433333
+    "lat": 31.435778,
+    "lon": -100.434333
   },
   {
     "site_no": "08179110",
@@ -195822,6 +196254,15 @@
     "lon": -122.8084687
   },
   {
+    "site_no": "12035380",
+    "name": "WYNOOCHEE LAKE NEAR GRISDALE, WA",
+    "state": "WA",
+    "city": "Grisdale",
+    "county_name": "",
+    "lat": 47.3853354,
+    "lon": -123.6056981
+  },
+  {
     "site_no": "12037400",
     "name": "WYNOOCHEE RIVER ABOVE BLACK CREEK NR MONTESANO, WA",
     "state": "WA",
@@ -196390,12 +196831,12 @@
   },
   {
     "site_no": "04026390",
-    "name": "BEARTRAP CREEK AT U.S. HIGHWAY 2 NEAR ASHLAND, WI",
+    "name": "BEARTRAP CREEK AT US HIGHWAY 2 NEAR ASHLAND, WI",
     "state": "WI",
-    "city": "U.S. Highway 2 Near Ashland",
+    "city": "Us Highway 2 Near Ashland",
     "county_name": "",
-    "lat": 46.60916667,
-    "lon": -90.7602778
+    "lat": 46.609167,
+    "lon": -90.760278
   },
   {
     "site_no": "04072219",
@@ -198034,6 +198475,15 @@
     "county_name": "",
     "lat": 44.2844345,
     "lon": -88.1306579
+  },
+  {
+    "site_no": "04085129",
+    "name": "EAST RIVER AT ALLOUEZ AVE. BRIDGE AT ALLOUEZ, WI",
+    "state": "WI",
+    "city": "Allouez Ave. Bridge At Allouez",
+    "county_name": "",
+    "lat": 44.47458333,
+    "lon": -88.00825
   },
   {
     "site_no": "04085138",
@@ -202093,15 +202543,6 @@
     "county_name": "",
     "lat": 43.18805556,
     "lon": -88.7261111
-  },
-  {
-    "site_no": "05424060",
-    "name": "ROCK RIVER NEAR HORICON, WI",
-    "state": "WI",
-    "city": "Horicon",
-    "county_name": "",
-    "lat": 43.41611475,
-    "lon": -88.6444965
   },
   {
     "site_no": "05424157",
